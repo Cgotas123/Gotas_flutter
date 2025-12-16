@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700028625984",
+    "project_id": "gotasproject-b6f1c",
+    "storage_bucket": "gotasproject-b6f1c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700028625984:android:071aebce2d77c370a3eba5",
+        "android_client_info": {
+          "package_name": "com.example.gotas_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHHgfywF587sZvkiAMe6eKjVOPFXMj8kw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
